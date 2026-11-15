@@ -1,0 +1,49 @@
+.blog-post {
+  margin-bottom: 32px;
+}
+
+.post-title {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: #111827;
+}
+
+.post-content {
+  font-size: 1.05rem;
+  margin-bottom: 16px;
+  color: #374151;
+}
+
+.post-meta {
+  font-size: 0.95rem;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+.post-meta strong {
+  color: #111827;
+}
+
+
+.like-button {
+  margin-top: 16px;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 20px;
+  padding: 8px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.like-button:hover {
+  border-color: #ef4444;
+}
+
+.like-button.liked {
+  background: #fee2e2;
+  border-color: #ef4444;
+  color: #b91c1c;
+}

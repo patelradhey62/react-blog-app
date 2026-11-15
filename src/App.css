@@ -1,0 +1,117 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  padding: 40px 20px;
+}
+
+.post-card {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.contact-form label {
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.contact-form button {
+  background: #f5b400;
+  color: #ffffff;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 28px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #d99f00;
+}
+
+@media (max-width: 600px) {
+  .main-content {
+    padding: 20px 12px;
+  }
+
+  .post-card {
+    padding: 20px;
+  }
+}
+
+
+.post-list {
+  list-style: none;
+  padding: 0;
+}
+
+.post-item {
+  border: 1px solid rgba(128, 128, 128, 0.35);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.post-item a {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.post-item p {
+  margin-top: 6px;
+}
+
+.author-box {
+  margin: 16px 0;
+  padding: 12px 16px;
+  border-left: 4px solid #2563eb;
+  background: rgba(37, 99, 235, 0.08);
+  border-radius: 8px;
+}
+
+.comments .comment-list {
+  list-style: none;
+  padding: 0;
+}
+
+.comment-item {
+  border: 1px solid rgba(128, 128, 128, 0.35);
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+}
+
+.comment-name {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.error-message {
+  color: #dc2626;
+  font-weight: 600;
+}

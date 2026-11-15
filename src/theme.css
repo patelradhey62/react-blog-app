@@ -1,0 +1,71 @@
+
+body.dark {
+  background-color: #0f172a;
+  color: #e5e7eb;
+  color-scheme: dark;
+}
+
+body.dark .post-card {
+  background: #1e293b;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+body.dark .post-card a {
+  color: #93c5fd;
+}
+
+body.dark .post-title {
+  color: #f9fafb;
+}
+
+body.dark .post-content,
+body.dark .comment-list li {
+  color: #cbd5e1;
+}
+
+body.dark .post-meta {
+  color: #94a3b8;
+}
+
+body.dark .post-meta strong {
+  color: #f1f5f9;
+}
+
+body.dark .like-button {
+  background: #1e293b;
+  border-color: #475569;
+  color: #e5e7eb;
+}
+
+body.dark .like-button.liked {
+  background: #7f1d1d;
+  border-color: #ef4444;
+  color: #fecaca;
+}
+
+body.dark .comment-input,
+body.dark .post-card input,
+body.dark .post-card textarea {
+  background: #0f172a;
+  color: #e5e7eb;
+  border: 1px solid #475569;
+}
+
+body.dark .footer {
+  background: #020617;
+}
+
+.theme-toggle {
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 20px;
+  padding: 4px 14px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
