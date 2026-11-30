@@ -1,11 +1,13 @@
-import { useState, useEffect } from 'react';
-import { useParams } from 'react-router';
+import { useState, useEffect, useContext } from 'react';
+import { useParams, Link } from 'react-router';
 import axios from 'axios';
 import CommentForm from '../CommentForm/CommentForm';
+import { AuthContext } from '../../context/AuthContext';
 import './Comments.css';
 
 function Comments() {
   const { id } = useParams();
+  const { isLoggedIn } = useContext(AuthContext);
   const [comments, setComments] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
@@ -43,7 +45,13 @@ function Comments() {
     <section className="comments">
       <h3 className="comments-title">Comments</h3>
 
-      <CommentForm onAddComment={addComment} />
+      {isLoggedIn ? (
+        <CommentForm onAddComment={addComment} />
+      ) : (
+        <p className="login-message">
+          Please <Link to="/login">log in</Link> to leave a comment.
+        </p>
+      )}
 
       {error && <p className="error-message">{error}</p>}
 

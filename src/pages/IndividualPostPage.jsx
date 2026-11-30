@@ -31,7 +31,7 @@ function IndividualPostPage() {
   if (error) {
     return (
       <div className="post-card">
-        <Link to="/">← Back to all posts</Link>
+        <Link to="/posts">← Back to all posts</Link>
         <p className="error-message">{error}</p>
       </div>
     );
@@ -40,7 +40,7 @@ function IndividualPostPage() {
   if (!post) {
     return (
       <div className="post-card">
-        <Link to="/">← Back to all posts</Link>
+        <Link to="/posts">← Back to all posts</Link>
         <p>Loading post...</p>
       </div>
     );
@@ -48,7 +48,7 @@ function IndividualPostPage() {
 
   return (
     <div className="post-card">
-      <Link to="/">← Back to all posts</Link>
+      <Link to="/posts">← Back to all posts</Link>
       <h2>{post.title}</h2>
       <p>{post.body}</p>
       {user && (

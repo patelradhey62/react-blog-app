@@ -1,0 +1,62 @@
+.home-hero {
+  text-align: center;
+  padding: 48px 16px;
+}
+.home-hero h1 {
+  font-size: clamp(2rem, 6vw, 3.25rem);
+  margin: 0 0 12px;
+}
+.home-tagline {
+  max-width: 600px;
+  margin: 0 auto 28px;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  opacity: 0.85;
+}
+.home-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 48px;
+}
+.home-btn {
+  padding: 14px 28px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 1.05rem;
+  text-decoration: none;
+  color: #fff;
+  transition: transform 0.15s;
+}
+.home-btn:hover {
+  transform: translateY(-2px);
+}
+.home-btn-primary {
+  background: linear-gradient(135deg, #3b5bdb, #5f3dc4);
+}
+.home-btn-secondary {
+  background: #e8b930;
+}
+.home-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.home-feature {
+  background: #fff;
+  color: #1a1d2e;
+  padding: 24px;
+  border-radius: 16px;
+  text-align: left;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+body.dark .home-feature {
+  background: #1e2538;
+  color: #f1f3f9;
+}
+.home-feature h3 {
+  margin-top: 0;
+}
