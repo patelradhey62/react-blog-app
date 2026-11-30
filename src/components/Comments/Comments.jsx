@@ -7,7 +7,7 @@ import './Comments.css';
 
 function Comments() {
   const { id } = useParams();
-  const { isLoggedIn } = useContext(AuthContext);
+  const { user, isLoggedIn } = useContext(AuthContext);
   const [comments, setComments] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
@@ -46,7 +46,7 @@ function Comments() {
       <h3 className="comments-title">Comments</h3>
 
       {isLoggedIn ? (
-        <CommentForm onAddComment={addComment} />
+        <CommentForm onAddComment={addComment} username={user.username} />
       ) : (
         <p className="login-message">
           Please <Link to="/login">log in</Link> to leave a comment.

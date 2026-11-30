@@ -1,29 +1,21 @@
 import { useState } from 'react';
 
-function CommentForm({ onAddComment }) {
-  const [name, setName] = useState('');
+function CommentForm({ onAddComment, username }) {
   const [comment, setComment] = useState('');
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    const trimmedName = name.trim();
     const trimmedComment = comment.trim();
-    if (!trimmedName || !trimmedComment) return;
-    onAddComment(trimmedName, trimmedComment);
-    setName('');
+    if (!trimmedComment) return;
+    onAddComment(username, trimmedComment);
     setComment('');
   };
 
   return (
     <form className="comment-form" onSubmit={handleSubmit}>
-      <input
-        type="text"
-        className="comment-input"
-        placeholder="Your name"
-        aria-label="Name"
-        value={name}
-        onChange={(e) => setName(e.target.value)}
-      />
+      <p className="commenting-as">
+        Commenting as <strong>{username}</strong>
+      </p>
       <input
         type="text"
         className="comment-input"
